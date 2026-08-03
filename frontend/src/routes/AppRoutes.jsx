@@ -2,9 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import MainLayout from "../layouts/MainLayout";
 import Dashboard from "../pages/Dashboard";
-
-// Temporary Pages
-const Chat = () => <h1 className="text-white text-3xl">Chat</h1>;
+import Chat from "../pages/Chat";
 const Agents = () => <h1 className="text-white text-3xl">Agents</h1>;
 const Projects = () => <h1 className="text-white text-3xl">Projects</h1>;
 const Documents = () => <h1 className="text-white text-3xl">Documents</h1>;
